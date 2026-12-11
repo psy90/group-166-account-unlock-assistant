@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2026-12-11T07:48:43.783782+00:00",
+    "employee_id": "EMP1001",
+    "action": "UNLOCK_ACCOUNT",
+    "details": "Ticket IAM-4644DA: Account status changed from LOCKED to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T07:48:43.864814+00:00",
+    "employee_id": "EMP1001",
+    "action": "SECURITY_LOCKOUT",
+    "details": "Exceeded maximum security question attempts (3/3). Escalated to IT Security."
+  },
+  {
+    "timestamp": "2026-12-11T07:49:18.079502+00:00",
+    "employee_id": "EMP1001",
+    "action": "UNLOCK_ACCOUNT",
+    "details": "Ticket IAM-3A1147: Account status changed from LOCKED to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T07:49:18.132657+00:00",
+    "employee_id": "EMP1001",
+    "action": "SECURITY_LOCKOUT",
+    "details": "Exceeded maximum security question attempts (3/3). Escalated to IT Security."
+  },
+  {
+    "timestamp": "2026-12-11T08:46:35.968411+00:00",
+    "employee_id": "EMP1001",
+    "action": "UNLOCK_ACCOUNT",
+    "details": "Ticket IAM-F7466C: Account status changed from LOCKED to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T08:46:36.045364+00:00",
+    "employee_id": "EMP1001",
+    "action": "SECURITY_LOCKOUT",
+    "details": "Exceeded maximum security question attempts (3/3). Escalated to IT Security."
+  },
+  {
+    "timestamp": "2026-12-11T08:50:38.395066+00:00",
+    "employee_id": "EMP1001",
+    "action": "UNLOCK_ACCOUNT",
+    "details": "Ticket IAM-E22FB8: Account status changed from LOCKED to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T08:50:38.399227+00:00",
+    "employee_id": "EMP1003",
+    "action": "RESET_PASSWORD",
+    "details": "Ticket PWD-F03E52: Temporary password issued and account set to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T08:50:38.415823+00:00",
+    "employee_id": "EMP1001",
+    "action": "SECURITY_LOCKOUT",
+    "details": "Exceeded maximum security question attempts (3/3). Escalated to IT Security."
+  },
+  {
+    "timestamp": "2026-12-11T09:56:34.758712+00:00",
+    "employee_id": "EMP1001",
+    "action": "UNLOCK_ACCOUNT",
+    "details": "Ticket IAM-8F0E8E: Account status changed from LOCKED to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T09:56:34.763417+00:00",
+    "employee_id": "EMP1003",
+    "action": "RESET_PASSWORD",
+    "details": "Ticket PWD-16FF1B: Temporary password issued and account set to ACTIVE."
+  },
+  {
+    "timestamp": "2026-12-11T09:56:34.783168+00:00",
+    "employee_id": "EMP1001",
+    "action": "SECURITY_LOCKOUT",
+    "details": "Exceeded maximum security question attempts (3/3). Escalated to IT Security."
+  }
+]

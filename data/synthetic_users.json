@@ -1,0 +1,112 @@
+{
+  "EMP1001": {
+    "employee_id": "EMP1001",
+    "email": "arjun.sharma@acme-corp.example",
+    "full_name": "Arjun Sharma",
+    "department": "Engineering",
+    "account_status": "LOCKED",
+    "lock_reason": "5 failed SSO login attempts",
+    "failed_verification_attempts": 0,
+    "security_locked": false,
+    "security_questions": [
+      {
+        "question_id": "Q1",
+        "prompt": "What is the name of the city where you were born?",
+        "answer": "jaipur"
+      },
+      {
+        "question_id": "Q2",
+        "prompt": "What was the name of your first pet?",
+        "answer": "bruno"
+      }
+    ]
+  },
+  "EMP1002": {
+    "employee_id": "EMP1002",
+    "email": "priya.nair@acme-corp.example",
+    "full_name": "Priya Nair",
+    "department": "Finance",
+    "account_status": "ACTIVE",
+    "lock_reason": null,
+    "failed_verification_attempts": 0,
+    "security_locked": false,
+    "security_questions": [
+      {
+        "question_id": "Q1",
+        "prompt": "What is your mother's maiden name?",
+        "answer": "menon"
+      },
+      {
+        "question_id": "Q2",
+        "prompt": "What high school did you attend?",
+        "answer": "kendriya vidyalaya"
+      }
+    ]
+  },
+  "EMP1003": {
+    "employee_id": "EMP1003",
+    "email": "rohan.verma@acme-corp.example",
+    "full_name": "Rohan Verma",
+    "department": "Operations",
+    "account_status": "LOCKED",
+    "lock_reason": "Password expired",
+    "failed_verification_attempts": 0,
+    "security_locked": false,
+    "security_questions": [
+      {
+        "question_id": "Q1",
+        "prompt": "What is your favorite childhood book?",
+        "answer": "malgudi days"
+      },
+      {
+        "question_id": "Q2",
+        "prompt": "What model was your first car?",
+        "answer": "alto"
+      }
+    ]
+  },
+  "EMP1004": {
+    "employee_id": "EMP1004",
+    "email": "rohan.gupta@acme-corp.example",
+    "full_name": "Rohan Gupta",
+    "department": "Marketing",
+    "account_status": "LOCKED",
+    "lock_reason": "3 failed VPN attempts",
+    "failed_verification_attempts": 0,
+    "security_locked": false,
+    "security_questions": [
+      {
+        "question_id": "Q1",
+        "prompt": "What city did you get your first job in?",
+        "answer": "pune"
+      },
+      {
+        "question_id": "Q2",
+        "prompt": "What is your favorite sport?",
+        "answer": "cricket"
+      }
+    ]
+  },
+  "EMP1005": {
+    "employee_id": "EMP1005",
+    "email": "meera.iyer@acme-corp.example",
+    "full_name": "Meera Iyer",
+    "department": "HR",
+    "account_status": "LOCKED",
+    "lock_reason": "Security policy lock",
+    "failed_verification_attempts": 3,
+    "security_locked": true,
+    "security_questions": [
+      {
+        "question_id": "Q1",
+        "prompt": "What is your favorite food?",
+        "answer": "dosa"
+      },
+      {
+        "question_id": "Q2",
+        "prompt": "What street did you grow up on?",
+        "answer": "mg road"
+      }
+    ]
+  }
+}
